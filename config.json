@@ -1,0 +1,43 @@
+{
+  "company": "LFL (LarpForLife)",
+
+  "ollama_host": "http://127.0.0.1:11434",
+  "model": "huihui_ai/qwen3.5-abliterated:9b",
+  "context_tokens": 8192,
+  "keep_alive": "15m",
+
+  "microphone": "",
+  "talk_key": "f9",
+  "stop_key": "f10",
+  "wake_names": ["burdys", "burdysi", "burdis", "burdisi", "burdyši", "birdies", "burdies", "bardys", "bardysi", "budis", "budisi", "buldysi", "birdys", "buldsi", "berties", "bůh jsi"],
+  "phrases": {
+    "odpoj mě": ["odpowiem nie", "odpowiem mi", "odpoje mnie", "odpoję"],
+    "napiš": ["napejs", "napejš", "napej", "napeiš", "napeis", "napisz", "napíš", "na peixe", "na pejš", "napyš"],
+    "pošli": ["pošly", "poszli", "pošlij"],
+    "ji ztlum": ["jistlum", "jiztlum", "jislum"],
+    "ztlum": ["slum", "stlum", "zlum", "tlum"],
+    "mě": ["mnie", "mnje"],
+    "larp": ["lep", "lép", "larb", "lárp"]
+  },
+  "names": {
+    "Discord": ["this card", "this square", "this cord", "this court", "the scored", "diskord", "disco", "disko", "diskolt", "disclt", "disklt", "diskot", "dyskord"],
+    "Malování": [],
+    "Spotify": ["spotifaj"],
+    "BURDYS": ["burdis", "burdys", "birdies", "burdies"]
+  },
+  "voices": {"cs": "cs_CZ-jirka-medium", "en": "en_US-john-medium"},
+
+  "approved_apps": {
+    "Spotify": [],
+    "Discord": [],
+    "Steam": [],
+    "Google Chrome": ["chrome"],
+    "Brave": ["brave browser"],
+    "Calculator": ["kalkulačka", "kalkulacka"],
+    "Notepad": ["poznámkový blok", "poznamkovy blok"],
+    "Malování": ["paint", "ms paint", "microsoft paint", "mspaint"],
+    "File Explorer": ["průzkumník souborů", "pruzkumnik", "explorer"]
+  },
+  "no_control_while_running": ["VALORANT-Win64-Shipping.exe", "VALORANT.exe", "League of Legends.exe", "cs2.exe", "FortniteClient-Win64-Shipping.exe", "r5apex.exe", "RainbowSix.exe", "EscapeFromTarkov.exe"],
+  "file_folders": ["Desktop", "Documents", "Downloads"]
+}

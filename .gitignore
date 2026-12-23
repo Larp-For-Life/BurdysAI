@@ -1,0 +1,14 @@
+# Private: chats, tasks, recordings, your own settings and real company documents
+data/
+config.local.json
+knowledge/*
+!knowledge/SAMPLE-lfl-info.md
+backup-*/
+@AutomationLog.txt
+
+# Downloaded or made by programs
+.venv/
+models/
+__pycache__/
+.pytest_cache/
+.claude/

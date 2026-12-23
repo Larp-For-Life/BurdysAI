@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BURDYS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><strong>BURDYS</strong><span id="company"></span></div>
+  <nav>
+    <select id="language" aria-label="Reply language">
+      <option value="auto">Auto language</option><option value="cs">Čeština</option><option value="en">English</option>
+    </select>
+    <button id="voice" aria-pressed="true">Voice on</button>
+    <button id="wake" aria-pressed="false" title="Always listen for “Hej Burdysi”. The sound stays on this PC.">Wake word off</button>
+    <button id="fresh">New chat</button>
+    <button id="sleep" title="Free the graphics card before playing a game">Sleep</button>
+  </nav>
+</header>
+<main>
+  <section id="talk">
+    <div id="stage">
+      <div id="orb" data-state="idle"><i></i><i></i><b></b></div>
+      <p id="status" role="status">Ready</p>
+      <p id="brain"></p>
+    </div>
+    <div id="chat" aria-live="polite"></div>
+    <div id="confirm" role="alertdialog" aria-labelledby="question" hidden>
+      <p id="question"></p>
+      <button id="deny">Don't allow</button><button id="allow">Allow</button>
+    </div>
+    <form id="form">
+      <button type="button" id="mic">Hold to talk</button>
+      <input id="text" maxlength="4000" autocomplete="off" placeholder="Ask in English or Czech…" aria-label="Message">
+      <button id="send">Send</button>
+      <button type="button" id="stop" hidden>Stop</button>
+    </form>
+  </section>
+  <aside>
+    <h2>Tasks and plans</h2>
+    <ul id="items"></ul>
+    <h2>LFL documents</h2>
+    <ul id="files"></ul>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
